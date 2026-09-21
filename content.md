@@ -14,8 +14,8 @@ Some tips:
 - Below the schema on the left is a grey box containing a mini-lesson describing a method or technique that will be helpful for the task.
   - At the bottom of the grey box, you can click "view examples" to see a few ways of writing the method.
 - Below the schema on the right are the model files. You can modify them (e.g. to define an instance method) if you want to.
-- Below the models is a box to enter your query. The box will grow if you add multiple lines (e.g. to create intermediate variables). When you click "Run", the return value of the last line is what will be used as your result.
-- After you click "Run", there will be a banner below indicating whether you passed the task or not.
+- Below the models is a box to enter your query. The box will grow if you add multiple lines (e.g. to create intermediate variables). When you click "Run," the return value of the last line is what will be used as your result.
+- After you click "Run," there will be a banner below indicating whether you passed the task or not.
   - The banner will tell you the **class** of the value that your code returned. Pay attention to it.
   - You can click "error details" to see more information about why the tests didn't pass.
 - Below the banner, the actual value that was returned will be displayed (you can also find this value in the error details, under "got").
