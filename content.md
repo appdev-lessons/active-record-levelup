@@ -55,9 +55,9 @@ Now put a number on that list.
 
 - What does `Recipe.all.count` return?
 - 6
-  - Correct! There are six records in the table, and `.count` returns that number as an `Integer`.
+  - Yes! There are six records in the table, and `.count` returns that number as an `Integer`.
 - any
-  - Not quite.
+  - Not quite. Count the records that `Recipe.all` returns.
 {: .free_text_number #recipe_count title="Counting recipes" points="1" answer="1" }
 
 Next, the two ways of grabbing a single record, which are easy to mix up.
