@@ -37,6 +37,7 @@ They use a table that is _not_ in the game, so you'll have to apply what you pra
 | 16 | Lasagna | 6 | 90 |
 | 22 | Smoothie | 1 | 5 |
 | 26 | Fried Rice | 3 | 25 |
+{: .bleed-full }
 
 These six records are _all_ of the records in the table, and there's a `Recipe` model connected to it, just like the `Movie` model in the game. For each question, read the query and work out what it would return.
 
